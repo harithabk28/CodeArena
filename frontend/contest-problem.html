@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solve Contest Problem | CodeArena</title>
+
+    <link rel="stylesheet" href="css/contest-problem.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <h2>CodeArena</h2>
+
+        <nav>
+            <a href="problems.html">Problems</a>
+            <a href="contests.html">Contests</a>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <a href="#" id="backToContest" class="back-link">
+            &larr; Back to Contest
+        </a>
+
+        <!-- PROBLEM DETAILS -->
+        <section class="problem-container">
+
+            <div class="problem-details">
+
+                <h1 id="problem-title">
+                    Loading problem...
+                </h1>
+
+                <p id="problem-difficulty"></p>
+
+                <div id="problem-description"></div>
+
+                <div id="problem-examples"></div>
+
+                <div id="problem-constraints"></div>
+
+            </div>
+
+            <!-- CODE EDITOR -->
+            <div class="editor-container">
+
+                <h2>Code Editor</h2>
+
+                <label for="language">Programming Language</label>
+
+                <select id="language">
+                    <option value="java">Java</option>
+                </select>
+
+                <label for="code-editor">Write Your Code</label>
+
+                <textarea
+                    id="code-editor"
+                    spellcheck="false"
+                    placeholder="Write your Java code here..."
+                ></textarea>
+
+                <h3>Custom Input</h3>
+
+                <textarea
+                    id="custom-input"
+                    placeholder="Enter your custom input..."
+                ></textarea>
+
+                <div class="button-group">
+
+                    <button id="run-btn">
+                        Run Code
+                    </button>
+
+                    <button id="submit-btn">
+                        Submit Code
+                    </button>
+
+                </div>
+
+                <!-- RESULT -->
+                <div class="result-container">
+
+                    <h3>Execution Result</h3>
+
+                    <pre id="result">Your output will appear here.</pre>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/contest-problem.js"></script>
+
+</body>
+
+</html>

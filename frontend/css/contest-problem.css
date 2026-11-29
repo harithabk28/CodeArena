@@ -1,0 +1,350 @@
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fa;
+    color: #202938;
+    line-height: 1.6;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #172554;
+    color: white;
+    padding: 18px 5%;
+}
+
+.navbar h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.navbar nav a:hover {
+    color: #93c5fd;
+}
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.container {
+    width: 92%;
+    max-width: 1450px;
+    margin: 30px auto;
+}
+
+/* =====================================
+   BACK LINK
+===================================== */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   PROBLEM AND EDITOR LAYOUT
+===================================== */
+
+.problem-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* =====================================
+   PROBLEM DETAILS
+===================================== */
+
+.problem-details {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+.problem-details h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+    color: #172554;
+}
+
+#problem-difficulty {
+    display: inline-block;
+    padding: 5px 13px;
+    margin-bottom: 22px;
+    border-radius: 5px;
+    background: #e0e7ff;
+    color: #3730a3;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.problem-details h2 {
+    font-size: 19px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.problem-details p {
+    margin-bottom: 12px;
+    color: #475569;
+}
+
+.problem-details ul,
+.problem-details ol {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+.problem-details li {
+    margin-bottom: 7px;
+    color: #475569;
+}
+
+/* =====================================
+   EXAMPLES
+===================================== */
+
+.example-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    padding: 15px;
+    margin: 14px 0;
+}
+
+.example-card pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-top: 8px;
+    color: #334155;
+    font-family: Consolas, monospace;
+}
+
+/* =====================================
+   CODE EDITOR
+===================================== */
+
+.editor-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+.editor-container h2 {
+    font-size: 22px;
+    color: #172554;
+    margin-bottom: 18px;
+}
+
+.editor-container h3 {
+    font-size: 16px;
+    margin: 20px 0 10px;
+    color: #334155;
+}
+
+.editor-container label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.editor-container select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+}
+
+/* =====================================
+   TEXTAREAS
+===================================== */
+
+#code-editor {
+    width: 100%;
+    min-height: 390px;
+    padding: 16px;
+    background: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 7px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+    outline: none;
+    tab-size: 4;
+}
+
+#code-editor:focus {
+    border-color: #3b82f6;
+}
+
+#custom-input {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    resize: vertical;
+    outline: none;
+}
+
+#custom-input:focus {
+    border-color: #3b82f6;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#run-btn {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+#run-btn:hover {
+    background: #cbd5e1;
+}
+
+#submit-btn {
+    background: #2563eb;
+    color: white;
+}
+
+#submit-btn:hover {
+    background: #1d4ed8;
+}
+
+/* =====================================
+   EXECUTION RESULT
+===================================== */
+
+.result-container {
+    margin-top: 25px;
+    padding: 17px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #f8fafc;
+}
+
+.result-container h3 {
+    margin: 0 0 12px;
+}
+
+#result {
+    min-height: 70px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #334155;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .problem-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .problem-details,
+    .editor-container {
+        padding: 18px;
+    }
+
+    .problem-details h1 {
+        font-size: 22px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+}

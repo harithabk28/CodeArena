@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1e293b;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #ffffff;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #475569;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+/* PAGE HEADER */
+
+.page-header {
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* CONTEST SECTION */
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+}
+
+/* CONTEST LIST */
+
+.contest-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* CONTEST CARD */
+
+.contest-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.contest-card h3 {
+    font-size: 19px;
+    margin: 15px 0 10px;
+    color: #1e293b;
+}
+
+.contest-card .description {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.contest-status {
+    display: inline-block;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.contest-details {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 15px;
+}
+
+.contest-details p {
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+.join-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #1e40af;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.join-btn:hover {
+    background: #1e3a8a;
+}
+
+.join-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+

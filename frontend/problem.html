@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Problem - CodeArena</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <div class="logo">
+            CodeArena
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="problems.html">Problems</a>
+            <a href="contests.html">Contests</a>
+        </div>
+
+    </nav>
+
+
+    <!-- TWO PANEL WORKSPACE -->
+    <main class="coding-workspace">
+
+        <!-- LEFT: PROBLEM DESCRIPTION -->
+        <section class="problem-panel">
+
+            <h1 id="problem-title">Loading...</h1>
+
+            <p id="problem-difficulty" class="problem-difficulty"></p>
+
+            <div class="description-section">
+
+                <h2>Description</h2>
+
+                <p id="problem-description">
+                    Loading...
+                </p>
+
+            </div>
+
+
+            <div class="description-section">
+
+                <h2>Examples</h2>
+
+                <div id="problem-examples">
+                    Loading...
+                </div>
+
+            </div>
+
+
+            <div class="description-section">
+
+                <h2>Constraints</h2>
+
+                <ul id="problem-constraints">
+                    <li>Loading...</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT: CODE EDITOR -->
+        <section class="editor-panel">
+
+            <div class="editor-heading">
+
+                <h2>Write Your Java Code</h2>
+
+                <span class="language-label">Java</span>
+
+            </div>
+
+
+            <!-- CODE EDITOR -->
+            <textarea
+                id="code-editor"
+                spellcheck="false"
+                placeholder="Write your Java code here..."
+            ></textarea>
+
+
+            <!-- CUSTOM INPUT -->
+            <div class="custom-input-section">
+
+                <h2>Custom Input</h2>
+
+                <p>Enter your own input to test your code.</p>
+
+                <textarea
+                    id="custom-input"
+                    rows="5"
+                    placeholder="Enter input here..."
+                ></textarea>
+
+            </div>
+
+
+            <!-- ACTION BUTTONS -->
+            <div class="editor-actions">
+
+                <button id="run-btn" class="run-button">
+                    Run Code
+                </button>
+
+                <button id="submit-btn" class="submit-button">
+                    Submit Code
+                </button>
+
+            </div>
+
+
+            <!-- RESULT -->
+            <div class="result-section">
+
+                <h2>Execution Result</h2>
+
+                <div id="result">
+                    Output will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/problem.js"></script>
+
+</body>
+
+</html>
